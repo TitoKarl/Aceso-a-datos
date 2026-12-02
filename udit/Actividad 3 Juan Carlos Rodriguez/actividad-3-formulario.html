@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodo GET</title>
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 380px;
+        margin: 2px;
+        padding: 5px;
+        border: 2px solid #888;
+        font-family: 'Segoe ui', sans-serif;
+    }
+
+    #titulo {
+        color: #0066ff;
+        font-size: 17px;
+        font-weight: normal;
+        margin: 0 0 15px 0;
+    }
+
+    #extra {
+        color: #6699ff;
+        font-size: 13px;
+        margin-bottom: 17px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #0066ff;
+    }
+
+    tr {
+        border: 2px solid white;
+    }
+    #titulos {
+        color: white;
+        font-weight: bold;
+        font-size: 13px;
+        text-align: center;
+        padding: 5px;
+        border: 2px solid white;
+    }   
+    input[id="nombre"]{
+        width: 190px;
+    }
+
+    input[id="email"] {
+        width: 190px;
+    }
+    
+    input[id="asunto"] {
+        width: 110px;
+    }
+
+    input[type="submit"] {
+        margin-left: 150px;
+        text-align: center;
+    }
+</style>
+
+</head>
+<body>
+    <h1 id="titulo">Mandame tus comentarios</h1>
+    <p id="extra">Puedes mandarme tus comentarios. Utiliza este formulario y te contestare en cuanto pueda. Por favor comprueba que has escrito bien tu e-mail.</p>
+
+    <form action="actividad-3-recibir.php" method="post">
+        <table>
+            <tr>
+                <td id="titulos">Nombre:</td>
+                <td><input type="text" name="nombre" id="nombre" required></td>
+            </tr>
+            <tr>
+                <td id="titulos">E-mail:</td>
+                <td><input type="email" name="email" id="email" required></td>
+            </tr>
+            <tr>
+                <td id="titulos">Asunto:</td>
+                <td><input type="text" name="asunto" id="asunto" required></td>
+            </tr>
+            <tr>
+                <td id="titulos">Comentarios:</td>
+                <td><textarea name="comentario" id="comentario" rows="3" required></textarea></td>
+            </tr>
+        </table>
+
+        <div>
+            <input type="submit" value="Enviar">
+        </div>
+    </form>
+
+</body>
+</html>

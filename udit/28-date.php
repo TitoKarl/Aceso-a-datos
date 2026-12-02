@@ -16,6 +16,7 @@ switch ($dia){
 echo "<p>Hoy es $nombre</p>";
 
 $mes = date("M");
+echo $mes;
 
 switch ($mes){
     case "1"; $month = "eneri"; break;
@@ -28,9 +29,9 @@ switch ($mes){
     case "8"; $month = "agosto"; break;
     case "9"; $month = "septiembre"; break;
     case "10"; $month = "octubre"; break;
-    case "11"; $month = "noviembre"; break;
+    default: $month = "noviembre"; break;
     case "12"; $month = "diciempre"; break;
 }
 
-echo "<p>Estamos en $month</p>";
+echo "<p>Estamos en $month </p>";
 ?>

@@ -1,3 +1,3 @@
 <?php 
-print ('Hola ' . $_GET['nombre'] . '<br>' . 'Ciudad ' . $_GET['ciudad']. '<br>' . 'Tienes: ' . $_GET['edad'] . ' años');
+print ('Hola ' . $_GET['nombre']  ' ' . $_GET['email']. '<br>' . 'Asunto: ' . $_GET['edad'] . ' años');
 ?>
